@@ -4,6 +4,12 @@ title: klericka
 theme: PaperMod
 
 enableRobotsTXT: true
+
+# No tag or category pages.
+disableKinds:
+  - taxonomy
+  - term
+
 buildDrafts: false
 buildFuture: false
 buildExpired: false
@@ -38,6 +44,10 @@ params:
   socialIcons:
     - name: github
       url: "https://github.com/klericka"
+    - name: x
+      url: "https://x.com/0xKlericka"
+    - name: email
+      url: "mailto:klericka@proton.me"
 
 menu:
   main:
@@ -45,24 +55,6 @@ menu:
       name: Posts
       url: /posts/
       weight: 10
-    - identifier: archives
-      name: Archive
-      url: /archives/
-      weight: 20
-    - identifier: tags
-      name: Tags
-      url: /tags/
-      weight: 30
-    - identifier: search
-      name: Search
-      url: /search/
-      weight: 40
-
-outputs:
-  home:
-    - HTML
-    - RSS
-    - JSON # needed for the search page
 
 markup:
   highlight:
