@@ -1,7 +1,7 @@
 ---
 title: "Hello, world"
 date: 2026-12-17
-draft: true
+draft: false
 tags: ["meta"]
 summary: "First post placeholder."
 ---
